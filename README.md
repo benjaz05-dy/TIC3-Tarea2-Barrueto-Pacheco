@@ -55,7 +55,8 @@ sea más rápido: son dos modelos distintos y dos formas de ejecutarlos.
   `n_jobs=-1` contra 4 ms con `n_jobs=1` para la misma ventana.
 - En el ESP32 corre la versión reducida (20 árboles de profundidad 6) compilada en C, sin intérprete ni hilos.
 
-Mejora pendiente: fijar `n_jobs=1` al cargar el modelo para inferencia. El tiempo de la tabla es el que se midió en la demo, antes de ese cambio. No se volvió a medir en la Raspberry porque el equipamiento ya se había devuelto. Con las redes pasa lo esperado: la Raspberry es 5–16 veces más rápida que el
+Mejora pendiente: fijar `n_jobs=1` al cargar el modelo para inferencia. El tiempo de la tabla es el que se midió
+en la demo, antes de ese cambio. No se volvió a medir en la Raspberry porque el equipamiento ya se había devuelto. Con las redes pasa lo esperado: la Raspberry es 5–16 veces más rápida que el
 ESP32 (CNN-GAF 2,1 frente a 33,5 ms; CNN+LSTM 14,6 frente a 75 ms).
 
 ## Decisiones técnicas principales
@@ -70,4 +71,4 @@ ESP32 (CNN-GAF 2,1 frente a 33,5 ms; CNN+LSTM 14,6 frente a 75 ms).
 | Modelo por defecto | Random Forest (mejor F1 por sujeto: 0,92) |
 | Quieto | Desviación de \|a\| en la ventana < 0,03 g |
 
-
+Detalle completo en el digest (`informe/`).
