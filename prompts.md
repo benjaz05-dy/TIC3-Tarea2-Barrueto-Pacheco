@@ -60,4 +60,3 @@ Cada entrada tiene la etapa, el prompt completo (tal como lo escribimos), la her
 | Firmware de inferencia del curso con MPU6050 | Nuestro hardware usa BMI270 y el sistema de la Tarea 1; se integró la inferencia en ese firmware. |
 | KNN y Árbol de decisión (vienen en el script 01) | El enunciado pide exactamente 6 modelos. |
 | Aumento de datos por rotación para las redes | Se prefirió sumar personas reales con la orientación alineada; queda como mejora. |
-| Subir el repositorio a GitHub | La entrega es por zip al correo, igual que en la Tarea 1. |
