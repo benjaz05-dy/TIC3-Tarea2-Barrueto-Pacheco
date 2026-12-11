@@ -1,0 +1,9 @@
+,accuracy,accuracy,precision,precision,recall,recall,f1,f1
+evaluacion,azar_bloques,por_sujeto,azar_bloques,por_sujeto,azar_bloques,por_sujeto,azar_bloques,por_sujeto
+modelo,,,,,,,,
+CNN (GAF),0.7174,0.8956,0.8591,0.9246,0.7139,0.8974,0.7289,0.8797
+LSTM,0.9855,0.8697,0.9857,0.9152,0.9852,0.8729,0.9854,0.8581
+Naive Bayes,0.9300,0.8957,0.9325,0.8991,0.9296,0.8951,0.9306,0.8863
+Random Forest,0.9976,0.9232,0.9977,0.9308,0.9972,0.9249,0.9975,0.9199
+SVM (RBF),0.9976,0.9154,0.9977,0.9134,0.9977,0.9090,0.9977,0.8951
+Stacking CNN+LSTM,0.9831,0.9035,0.9821,0.9422,0.9829,0.9068,0.9824,0.8985

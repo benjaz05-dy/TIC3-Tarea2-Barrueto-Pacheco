@@ -1,0 +1,51 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796670974.521730   11895 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796670975.440975   11895 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+[azar por bloques] train=729 val=144 test=144 ventanas
+E0000 00:00:1796670976.672836   11895 cuda_platform.cc:57] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+=== Source Location Trace: ===
+external/xla/xla/stream_executor/cuda/cuda_status.cc:50
+
+WARNING:tensorflow:5 out of the last 11 calls to <function Trainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x7ff374e21760> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+WARNING:tensorflow:5 out of the last 11 calls to <function Trainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x7ff374e21760> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+  Naive Bayes          F1=0.945
+  Random Forest        F1=1.000
+  SVM (RBF)            F1=0.986
+  KNN (k=5)            F1=0.979
+  Arbol de Decision    F1=0.979
+  CNN (GAF)            F1=0.972
+  LSTM                 F1=0.958
+  Stacking CNN+LSTM    F1=0.972
+[por sujeto] entrena con ['pachec'], prueba con barruet: 504 ventanas
+  Naive Bayes          F1=0.864
+  Random Forest        F1=0.765
+  SVM (RBF)            F1=0.686
+  KNN (k=5)            F1=0.620
+  Arbol de Decision    F1=0.663
+  CNN (GAF)            F1=0.148
+  LSTM                 F1=0.481
+  Stacking CNN+LSTM    F1=0.482
+[por sujeto] entrena con ['barruet'], prueba con pachec: 513 ventanas
+  Naive Bayes          F1=0.753
+  Random Forest        F1=0.811
+  SVM (RBF)            F1=0.787
+  KNN (k=5)            F1=0.806
+  Arbol de Decision    F1=0.477
+  CNN (GAF)            F1=0.371
+  LSTM                 F1=0.482
+  Stacking CNN+LSTM    F1=0.457
+
+=== F1 macro (por sujeto = promedio de los 2 folds) ===
+evaluacion         azar_bloques  por_sujeto
+modelo                                     
+Arbol de Decision         0.979       0.570
+CNN (GAF)                 0.972       0.259
+KNN (k=5)                 0.979       0.713
+LSTM                      0.958       0.482
+Naive Bayes               0.945       0.809
+Random Forest             1.000       0.788
+SVM (RBF)                 0.986       0.737
+Stacking CNN+LSTM         0.972       0.470
+
+Guardado en salidas_evaluacion/
