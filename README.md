@@ -70,8 +70,4 @@ ESP32 (CNN-GAF 2,1 frente a 33,5 ms; CNN+LSTM 14,6 frente a 75 ms).
 | Modelo por defecto | Random Forest (mejor F1 por sujeto: 0,92) |
 | Quieto | Desviación de \|a\| en la ventana < 0,03 g |
 
-Detalle completo en el digest (`informe/`).
 
-> Por el límite de 25 MB de la entrega no se incluyen los CSV originales de una de las 4 personas externas
-> (`mine_s02`, ≈9 MB) ni los archivos fuente del digest. Sus muestras, ya alineadas, siguen en `datos/datos_todos.csv`,
-> que es el archivo que usan los scripts. Por eso `reentrenar_todo.sh` usa ese archivo tal como viene.
