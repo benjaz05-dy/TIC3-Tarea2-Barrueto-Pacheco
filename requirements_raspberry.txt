@@ -1,0 +1,7 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+joblib
+tensorflow
+smbus2        # solo para leer un sensor I2C conectado a la Raspberry
